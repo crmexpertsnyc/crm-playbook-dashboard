@@ -195,7 +195,8 @@ function App() {
     { id: 'channels', label: 'Sales Channels', icon: Network },
     { id: 'performance', label: 'Performance', icon: Trophy },
     { id: 'strategy', label: 'Strategy', icon: Brain },
-    { id: 'cadence', label: 'Cadence', icon: Calendar }
+    { id: 'cadence', label: 'Cadence', icon: Calendar },
+    { id: 'outreach', label: 'Outreach', icon: MessageSquare }
   ]
 
   const formatCurrency = (value) => {
@@ -1159,6 +1160,326 @@ function App() {
                   </BarChart>
                 </ResponsiveContainer>
               </Card>
+            </motion.div>
+          )}
+
+          {activeSection === 'outreach' && (
+            <motion.div
+              key="outreach"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.3 }}
+            >
+              <div className="mb-6">
+                <h2 className="text-3xl font-bold mb-2 bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                  Sales Outreach Playbook
+                </h2>
+                <p className="text-slate-600 dark:text-slate-400">Structured, repeatable, and scalable outreach strategies for every lead type</p>
+              </div>
+
+              {/* Overview Cards */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <motion.div whileHover={{ scale: 1.02, y: -5 }}>
+                  <Card className="p-6 bg-gradient-to-br from-green-500 to-emerald-600 text-white border-0 shadow-xl h-full">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+                        <CheckCircle2 className="w-6 h-6" />
+                      </div>
+                      <h3 className="text-xl font-bold">Engaged Leads</h3>
+                    </div>
+                    <p className="text-white/90 mb-3">Warm leads who interacted with marketing</p>
+                    <div className="space-y-2 text-sm">
+                      <p>✓ 7-10 day conversion cycle</p>
+                      <p>✓ LinkedIn + Email + Phone</p>
+                      <p>✓ Score &gt;50 trigger</p>
+                    </div>
+                  </Card>
+                </motion.div>
+
+                <motion.div whileHover={{ scale: 1.02, y: -5 }}>
+                  <Card className="p-6 bg-gradient-to-br from-orange-500 to-amber-600 text-white border-0 shadow-xl h-full">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+                        <Zap className="w-6 h-6" />
+                      </div>
+                      <h3 className="text-xl font-bold">Unengaged Leads</h3>
+                    </div>
+                    <p className="text-white/90 mb-3">Dormant contacts requiring reactivation</p>
+                    <div className="space-y-2 text-sm">
+                      <p>✓ 14-day reactivation cycle</p>
+                      <p>✓ Educational tone</p>
+                      <p>✓ 30+ days no activity</p>
+                    </div>
+                  </Card>
+                </motion.div>
+
+                <motion.div whileHover={{ scale: 1.02, y: -5 }}>
+                  <Card className="p-6 bg-gradient-to-br from-blue-500 to-indigo-600 text-white border-0 shadow-xl h-full">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+                        <Globe className="w-6 h-6" />
+                      </div>
+                      <h3 className="text-xl font-bold">Cold Leads (Apollo)</h3>
+                    </div>
+                    <p className="text-white/90 mb-3">New prospects with no brand awareness</p>
+                    <div className="space-y-2 text-sm">
+                      <p>✓ 15-day warm-up cycle</p>
+                      <p>✓ Credibility building</p>
+                      <p>✓ 5x5x5 persistence rule</p>
+                    </div>
+                  </Card>
+                </motion.div>
+              </div>
+
+              {/* Engaged Leads Sequence */}
+              <Card className="p-6 shadow-xl mb-6">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <CheckCircle2 className="w-5 h-5 text-green-600" />
+                  Engaged Leads - 10-Day Sequence
+                </h3>
+                <p className="text-slate-600 dark:text-slate-400 mb-6">For leads who already interacted with marketing (opened emails, downloaded content, attended webinars)</p>
+                <div className="overflow-x-auto">
+                  <table className="w-full">
+                    <thead>
+                      <tr className="border-b-2 border-slate-200 dark:border-slate-700">
+                        <th className="text-left p-3 font-semibold">Day</th>
+                        <th className="text-left p-3 font-semibold">Channel</th>
+                        <th className="text-left p-3 font-semibold">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-blue-600">Day 1</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Linkedin className="w-4 h-4" />LinkedIn</span></td>
+                        <td className="p-3">Send connection request with personalized note referencing their engagement</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-blue-600">Day 2</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Thank them for engaging and offer a short call to discuss automation potential</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-blue-600">Day 4</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Phone className="w-4 h-4" />Phone</span></td>
+                        <td className="p-3">Call to confirm they received email; reference specific benefit</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-blue-600">Day 6</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Share relevant case study or success story</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-blue-600">Day 9</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><MessageSquare className="w-4 h-4" />LinkedIn/SMS</span></td>
+                        <td className="p-3">Brief reminder or check-in about automation opportunities</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div className="mt-6 p-4 bg-green-50 dark:bg-green-950 rounded-lg border border-green-200 dark:border-green-800">
+                  <h4 className="font-semibold mb-2 flex items-center gap-2">
+                    <Zap className="w-4 h-4 text-green-600" />
+                    Automation Triggers
+                  </h4>
+                  <ul className="text-sm space-y-1 text-slate-700 dark:text-slate-300">
+                    <li>• Auto-trigger when engagement score &gt;50 in Zoho CRM or EngageProCRM.ai</li>
+                    <li>• Assign follow-up tasks based on LinkedIn connection acceptance</li>
+                    <li>• Use CRMCoPilot.AI to auto-generate follow-up email drafts</li>
+                  </ul>
+                </div>
+              </Card>
+
+              {/* Unengaged Leads Sequence */}
+              <Card className="p-6 shadow-xl mb-6">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-orange-600" />
+                  Unengaged Leads - 14-Day Sequence
+                </h3>
+                <p className="text-slate-600 dark:text-slate-400 mb-6">For contacts in CRM who haven't responded or interacted - requires reactivation</p>
+                <div className="overflow-x-auto">
+                  <table className="w-full">
+                    <thead>
+                      <tr className="border-b-2 border-slate-200 dark:border-slate-700">
+                        <th className="text-left p-3 font-semibold">Day</th>
+                        <th className="text-left p-3 font-semibold">Channel</th>
+                        <th className="text-left p-3 font-semibold">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 1</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Reintroduce company value; mention CRMCoPilot.AI and EngageProCRM.ai</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 3</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Linkedin className="w-4 h-4" />LinkedIn</span></td>
+                        <td className="p-3">Connect or comment on a relevant post</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 5</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Address common pain point about automating outreach</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 8</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Phone className="w-4 h-4" />Phone</span></td>
+                        <td className="p-3">Ask if they're exploring new CRM or automation options</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 12</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Offer free trial or assessment call</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-orange-600">Day 14</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><MessageSquare className="w-4 h-4" />SMS</span></td>
+                        <td className="p-3">Simple check-in about exploring automation tools</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div className="mt-6 p-4 bg-orange-50 dark:bg-orange-950 rounded-lg border border-orange-200 dark:border-orange-800">
+                  <h4 className="font-semibold mb-2 flex items-center gap-2">
+                    <Zap className="w-4 h-4 text-orange-600" />
+                    Automation Triggers
+                  </h4>
+                  <ul className="text-sm space-y-1 text-slate-700 dark:text-slate-300">
+                    <li>• Reactivate leads with no engagement for 30+ days using EngageProCRM.ai workflow</li>
+                    <li>• Auto-tag as "Dormant – Outreach" in Zoho CRM</li>
+                    <li>• Assign to done-for-you calling team if unresponsive after 2 emails</li>
+                  </ul>
+                </div>
+              </Card>
+
+              {/* Cold Leads Sequence */}
+              <Card className="p-6 shadow-xl mb-6">
+                <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                  <Globe className="w-5 h-5 text-blue-600" />
+                  Cold Leads (Apollo) - 15-Day Sequence
+                </h3>
+                <p className="text-slate-600 dark:text-slate-400 mb-6">For completely new prospects with no brand awareness - warm them up and build trust</p>
+                <div className="overflow-x-auto">
+                  <table className="w-full">
+                    <thead>
+                      <tr className="border-b-2 border-slate-200 dark:border-slate-700">
+                        <th className="text-left p-3 font-semibold">Day</th>
+                        <th className="text-left p-3 font-semibold">Channel</th>
+                        <th className="text-left p-3 font-semibold">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 1</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Personalized cold outreach introducing CRM Experts Online + value</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 3</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Linkedin className="w-4 h-4" />LinkedIn</span></td>
+                        <td className="p-3">Connection request mentioning shared industry or challenge</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 6</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Send case study or testimonial for credibility</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 9</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Phone className="w-4 h-4" />Phone</span></td>
+                        <td className="p-3">Light intro by rep or done-for-you calling team</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 12</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><Mail className="w-4 h-4" />Email</span></td>
+                        <td className="p-3">Invite to try CRMCoPilot.AI or schedule discovery call</td>
+                      </tr>
+                      <tr className="border-b border-slate-100 dark:border-slate-800">
+                        <td className="p-3"><Badge className="bg-indigo-600">Day 15</Badge></td>
+                        <td className="p-3"><span className="flex items-center gap-2"><MessageSquare className="w-4 h-4" />SMS</span></td>
+                        <td className="p-3">Short follow-up message confirming interest</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div className="mt-6 p-4 bg-blue-50 dark:bg-blue-950 rounded-lg border border-blue-200 dark:border-blue-800">
+                  <h4 className="font-semibold mb-2 flex items-center gap-2">
+                    <Zap className="w-4 h-4 text-blue-600" />
+                    Automation Triggers
+                  </h4>
+                  <ul className="text-sm space-y-1 text-slate-700 dark:text-slate-300">
+                    <li>• Build Cold Lead Nurture Sequence in EngageProCRM.ai with 3 emails, 1 LinkedIn touch</li>
+                    <li>• Use CRMCoPilot.AI to auto-generate follow-up variations based on replies</li>
+                    <li>• Add "warm-up" tag in Zoho CRM once lead clicks or replies</li>
+                  </ul>
+                </div>
+              </Card>
+
+              {/* Sales Coaching & Best Practices */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <Card className="p-6 shadow-xl">
+                  <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                    <BookOpen className="w-5 h-5 text-purple-600" />
+                    Sales Coaching Guidance
+                  </h3>
+                  <div className="space-y-4">
+                    <div className="p-4 bg-green-50 dark:bg-green-950 rounded-lg border border-green-200 dark:border-green-800">
+                      <h4 className="font-semibold mb-2">Engaged Leads</h4>
+                      <p className="text-sm text-slate-700 dark:text-slate-300">Curious → consultative tone</p>
+                    </div>
+                    <div className="p-4 bg-orange-50 dark:bg-orange-950 rounded-lg border border-orange-200 dark:border-orange-800">
+                      <h4 className="font-semibold mb-2">Unengaged Leads</h4>
+                      <p className="text-sm text-slate-700 dark:text-slate-300">Empathetic → problem-solving tone</p>
+                    </div>
+                    <div className="p-4 bg-blue-50 dark:bg-blue-950 rounded-lg border border-blue-200 dark:border-blue-800">
+                      <h4 className="font-semibold mb-2">Cold Leads</h4>
+                      <p className="text-sm text-slate-700 dark:text-slate-300">Credibility + brevity → professional and data-backed tone</p>
+                    </div>
+                    <div className="p-4 bg-purple-50 dark:bg-purple-950 rounded-lg border border-purple-200 dark:border-purple-800">
+                      <h4 className="font-semibold mb-2">5x5x5 Persistence Rule</h4>
+                      <p className="text-sm text-slate-700 dark:text-slate-300">5 touches across 5 channels over 5–10 business days</p>
+                    </div>
+                  </div>
+                </Card>
+
+                <Card className="p-6 shadow-xl">
+                  <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                    <Settings className="w-5 h-5 text-indigo-600" />
+                    Technology Integration
+                  </h3>
+                  <div className="space-y-3">
+                    <div className="p-4 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                      <h4 className="font-bold mb-1 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
+                        Zoho CRM
+                      </h4>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Central hub for lead scoring, tagging, and activity tracking</p>
+                    </div>
+                    <div className="p-4 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                      <h4 className="font-bold mb-1 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-purple-600 rounded-full"></div>
+                        EngageProCRM.ai
+                      </h4>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Manage sequences, automate workflows, track multichannel engagement</p>
+                    </div>
+                    <div className="p-4 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                      <h4 className="font-bold mb-1 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-green-600 rounded-full"></div>
+                        CRMCoPilot.AI
+                      </h4>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">AI assists with email drafting, personalization, follow-up timing</p>
+                    </div>
+                    <div className="p-4 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                      <h4 className="font-bold mb-1 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-orange-600 rounded-full"></div>
+                        Done-for-You Calling
+                      </h4>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Integrate via Zoho or EngageProCRM using task assignment workflows</p>
+                    </div>
+                  </div>
+                </Card>
+              </div>
             </motion.div>
           )}
         </AnimatePresence>
