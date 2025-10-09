@@ -194,7 +194,8 @@ function App() {
     { id: 'products', label: 'Products & Services', icon: Layers },
     { id: 'channels', label: 'Sales Channels', icon: Network },
     { id: 'performance', label: 'Performance', icon: Trophy },
-    { id: 'strategy', label: 'Strategy', icon: Brain }
+    { id: 'strategy', label: 'Strategy', icon: Brain },
+    { id: 'cadence', label: 'Cadence', icon: Calendar }
   ]
 
   const formatCurrency = (value) => {
@@ -943,6 +944,221 @@ function App() {
                   </div>
                 </Card>
               </div>
+            </motion.div>
+          )}
+
+          {activeSection === 'cadence' && (
+            <motion.div
+              key="cadence"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.3 }}
+            >
+              <div className="mb-6">
+                <h2 className="text-3xl font-bold mb-2 bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                  Sales Activity Cadence
+                </h2>
+                <p className="text-slate-600 dark:text-slate-400">Weekly and monthly targets for consistent pipeline generation</p>
+              </div>
+
+              {/* Weekly Targets */}
+              <Card className="p-6 shadow-xl mb-6">
+                <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
+                  <Calendar className="w-5 h-5 text-blue-600" />
+                  Weekly Activity Targets
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950 dark:to-cyan-950 border-2 border-blue-200 dark:border-blue-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <Phone className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Outbound Calls</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-blue-600 mb-1">100</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950 dark:to-pink-950 border-2 border-purple-200 dark:border-purple-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                        <Mail className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Emails Sent</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-purple-600 mb-1">150</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">emails per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950 border-2 border-green-200 dark:border-green-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
+                        <MessageSquare className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">LinkedIn Outreach</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-green-600 mb-1">50</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">connections per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-950 dark:to-amber-950 border-2 border-orange-200 dark:border-orange-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center">
+                        <Calendar className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Demos Booked</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-orange-600 mb-1">8-10</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">demos per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-indigo-50 to-blue-50 dark:from-indigo-950 dark:to-blue-950 border-2 border-indigo-200 dark:border-indigo-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center">
+                        <Users className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Discovery Calls</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-indigo-600 mb-1">12-15</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-pink-50 to-rose-50 dark:from-pink-950 dark:to-rose-950 border-2 border-pink-200 dark:border-pink-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-pink-600 rounded-lg flex items-center justify-center">
+                        <FileText className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Proposals Sent</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-pink-600 mb-1">5-7</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">proposals per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950 dark:to-cyan-950 border-2 border-teal-200 dark:border-teal-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                        <CheckCircle2 className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Follow-ups</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-teal-600 mb-1">30-40</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">follow-ups per week</p>
+                  </motion.div>
+
+                  <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-violet-50 to-purple-50 dark:from-violet-950 dark:to-purple-950 border-2 border-violet-200 dark:border-violet-800">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-10 h-10 bg-violet-600 rounded-lg flex items-center justify-center">
+                        <Target className="w-5 h-5 text-white" />
+                      </div>
+                      <h4 className="font-bold">Meetings Set</h4>
+                    </div>
+                    <p className="text-4xl font-bold text-violet-600 mb-1">6-8</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">meetings per week</p>
+                  </motion.div>
+                </div>
+              </Card>
+
+              {/* Monthly Targets */}
+              <Card className="p-6 shadow-xl mb-6">
+                <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
+                  <TrendingUp className="w-5 h-5 text-purple-600" />
+                  Monthly Activity Targets
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-950 dark:to-indigo-950 border border-blue-200 dark:border-blue-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Total Outreach</h4>
+                        <Phone className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-blue-600 mb-1">400-500</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Calls + Emails combined</p>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950 border border-green-200 dark:border-green-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Qualified Leads</h4>
+                        <UserPlus className="w-5 h-5 text-green-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-green-600 mb-1">40-50</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">SQLs generated per month</p>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950 dark:to-pink-950 border border-purple-200 dark:border-purple-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Demos Conducted</h4>
+                        <Calendar className="w-5 h-5 text-purple-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-purple-600 mb-1">32-40</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Product demos per month</p>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-950 dark:to-amber-950 border border-orange-200 dark:border-orange-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Proposals Submitted</h4>
+                        <FileText className="w-5 h-5 text-orange-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-orange-600 mb-1">20-28</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">Formal proposals per month</p>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950 dark:to-cyan-950 border border-teal-200 dark:border-teal-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Deals Closed</h4>
+                        <Trophy className="w-5 h-5 text-teal-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-teal-600 mb-1">8-12</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">New customers per month</p>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div className="p-5 rounded-xl bg-gradient-to-br from-rose-50 to-pink-50 dark:from-rose-950 dark:to-pink-950 border border-rose-200 dark:border-rose-800">
+                      <div className="flex items-center justify-between mb-3">
+                        <h4 className="font-bold">Pipeline Value</h4>
+                        <DollarSign className="w-5 h-5 text-rose-600" />
+                      </div>
+                      <p className="text-3xl font-bold text-rose-600 mb-1">$75K-$90K</p>
+                      <p className="text-sm text-slate-600 dark:text-slate-400">New pipeline added monthly</p>
+                    </div>
+                  </div>
+                </div>
+              </Card>
+
+              {/* Activity Breakdown Chart */}
+              <Card className="p-6 shadow-xl">
+                <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
+                  <BarChart3 className="w-5 h-5 text-indigo-600" />
+                  Weekly Activity Breakdown
+                </h3>
+                <ResponsiveContainer width="100%" height={300}>
+                  <BarChart data={[
+                    { activity: 'Calls', target: 100, actual: 95 },
+                    { activity: 'Emails', target: 150, actual: 142 },
+                    { activity: 'LinkedIn', target: 50, actual: 48 },
+                    { activity: 'Demos', target: 9, actual: 10 },
+                    { activity: 'Proposals', target: 6, actual: 7 },
+                    { activity: 'Meetings', target: 7, actual: 8 }
+                  ]}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="activity" />
+                    <YAxis />
+                    <Tooltip />
+                    <Legend />
+                    <Bar dataKey="target" fill="#8b5cf6" name="Weekly Target" />
+                    <Bar dataKey="actual" fill="#3b82f6" name="Current Week" />
+                  </BarChart>
+                </ResponsiveContainer>
+              </Card>
             </motion.div>
           )}
         </AnimatePresence>
