@@ -960,14 +960,14 @@ function App() {
                 <h2 className="text-3xl font-bold mb-2 bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                   Sales Activity Cadence
                 </h2>
-                <p className="text-slate-600 dark:text-slate-400">Weekly and monthly targets for consistent pipeline generation</p>
+                <p className="text-slate-600 dark:text-slate-400">Daily and monthly targets for consistent pipeline generation</p>
               </div>
 
               {/* Weekly Targets */}
               <Card className="p-6 shadow-xl mb-6">
                 <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
                   <Calendar className="w-5 h-5 text-blue-600" />
-                  Weekly Activity Targets
+                  Daily Activity Targets
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950 dark:to-cyan-950 border-2 border-blue-200 dark:border-blue-800">
@@ -977,8 +977,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Outbound Calls</h4>
                     </div>
-                    <p className="text-4xl font-bold text-blue-600 mb-1">100</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per week</p>
+                    <p className="text-4xl font-bold text-blue-600 mb-1">20</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950 dark:to-pink-950 border-2 border-purple-200 dark:border-purple-800">
@@ -988,8 +988,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Emails Sent</h4>
                     </div>
-                    <p className="text-4xl font-bold text-purple-600 mb-1">150</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">emails per week</p>
+                    <p className="text-4xl font-bold text-purple-600 mb-1">30</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">emails per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950 border-2 border-green-200 dark:border-green-800">
@@ -999,8 +999,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">LinkedIn Outreach</h4>
                     </div>
-                    <p className="text-4xl font-bold text-green-600 mb-1">50</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">connections per week</p>
+                    <p className="text-4xl font-bold text-green-600 mb-1">10</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">connections per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-950 dark:to-amber-950 border-2 border-orange-200 dark:border-orange-800">
@@ -1010,8 +1010,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Demos Booked</h4>
                     </div>
-                    <p className="text-4xl font-bold text-orange-600 mb-1">8-10</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">demos per week</p>
+                    <p className="text-4xl font-bold text-orange-600 mb-1">2</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">demos per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-indigo-50 to-blue-50 dark:from-indigo-950 dark:to-blue-950 border-2 border-indigo-200 dark:border-indigo-800">
@@ -1021,8 +1021,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Discovery Calls</h4>
                     </div>
-                    <p className="text-4xl font-bold text-indigo-600 mb-1">12-15</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per week</p>
+                    <p className="text-4xl font-bold text-indigo-600 mb-1">3</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">calls per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-pink-50 to-rose-50 dark:from-pink-950 dark:to-rose-950 border-2 border-pink-200 dark:border-pink-800">
@@ -1032,8 +1032,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Proposals Sent</h4>
                     </div>
-                    <p className="text-4xl font-bold text-pink-600 mb-1">5-7</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">proposals per week</p>
+                    <p className="text-4xl font-bold text-pink-600 mb-1">3-4</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">proposals per day (incl. 2-3 Upwork)</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950 dark:to-cyan-950 border-2 border-teal-200 dark:border-teal-800">
@@ -1043,8 +1043,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Follow-ups</h4>
                     </div>
-                    <p className="text-4xl font-bold text-teal-600 mb-1">30-40</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">follow-ups per week</p>
+                    <p className="text-4xl font-bold text-teal-600 mb-1">6-8</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">follow-ups per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-violet-50 to-purple-50 dark:from-violet-950 dark:to-purple-950 border-2 border-violet-200 dark:border-violet-800">
@@ -1054,8 +1054,8 @@ function App() {
                       </div>
                       <h4 className="font-bold">Meetings Set</h4>
                     </div>
-                    <p className="text-4xl font-bold text-violet-600 mb-1">6-8</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">meetings per week</p>
+                    <p className="text-4xl font-bold text-violet-600 mb-1">1-2</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">meetings per day</p>
                   </motion.div>
                 </div>
               </Card>
@@ -1139,24 +1139,24 @@ function App() {
               <Card className="p-6 shadow-xl">
                 <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
                   <BarChart3 className="w-5 h-5 text-indigo-600" />
-                  Weekly Activity Breakdown
+                  Daily Activity Breakdown
                 </h3>
                 <ResponsiveContainer width="100%" height={300}>
                   <BarChart data={[
-                    { activity: 'Calls', target: 100, actual: 95 },
-                    { activity: 'Emails', target: 150, actual: 142 },
-                    { activity: 'LinkedIn', target: 50, actual: 48 },
-                    { activity: 'Demos', target: 9, actual: 10 },
-                    { activity: 'Proposals', target: 6, actual: 7 },
-                    { activity: 'Meetings', target: 7, actual: 8 }
+                    { activity: 'Calls', target: 20, actual: 19 },
+                    { activity: 'Emails', target: 30, actual: 28 },
+                    { activity: 'LinkedIn', target: 10, actual: 10 },
+                    { activity: 'Demos', target: 2, actual: 2 },
+                    { activity: 'Proposals', target: 3.5, actual: 4 },
+                    { activity: 'Meetings', target: 1.5, actual: 2 }
                   ]}>
                     <CartesianGrid strokeDasharray="3 3" />
                     <XAxis dataKey="activity" />
                     <YAxis />
                     <Tooltip />
                     <Legend />
-                    <Bar dataKey="target" fill="#8b5cf6" name="Weekly Target" />
-                    <Bar dataKey="actual" fill="#3b82f6" name="Current Week" />
+                    <Bar dataKey="target" fill="#8b5cf6" name="Daily Target" />
+                    <Bar dataKey="actual" fill="#3b82f6" name="Today" />
                   </BarChart>
                 </ResponsiveContainer>
               </Card>
