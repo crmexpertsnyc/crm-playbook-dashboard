@@ -1,0 +1,19 @@
+{
+  "project_name": "CRM Experts Sales Playbook Dashboard",
+  "project_path": "/home/ubuntu/crm-playbook-v4",
+  "framework": "react",
+  "build_tool": "vite",
+  "build_directory": "dist",
+  "branch": "branch-4",
+  "commit": "4dfdd456e0673bd4ee98cf18d4b86fcc34868853",
+  "build_status": "complete",
+  "ready_for_deployment": true,
+  "version": "4.0",
+  "updates": [
+    "Daily activity targets (converted from weekly)",
+    "Upwork proposals: 2-3 per day included in proposals metric",
+    "Updated charts to show daily breakdowns",
+    "All labels changed from weekly to daily"
+  ],
+  "deployment_timestamp": "2025-10-21T14:55:00Z"
+}

@@ -1,0 +1,8 @@
+{
+  "project_dir": "/home/ubuntu/crm-playbook-v4",
+  "framework": "react",
+  "build_dir": "dist",
+  "branch": "branch-4",
+  "commit": "4dfdd456e0673bd4ee98cf18d4b86fcc34868853",
+  "status": "ready"
+}

@@ -1030,10 +1030,10 @@ function App() {
                       <div className="w-10 h-10 bg-pink-600 rounded-lg flex items-center justify-center">
                         <FileText className="w-5 h-5 text-white" />
                       </div>
-                      <h4 className="font-bold">Proposals Sent</h4>
+                      <h4 className="font-bold">Upwork Proposals Sent</h4>
                     </div>
-                    <p className="text-4xl font-bold text-pink-600 mb-1">3-4</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">proposals per day (incl. 2-3 Upwork)</p>
+                    <p className="text-4xl font-bold text-pink-600 mb-1">5</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">proposals per day</p>
                   </motion.div>
 
                   <motion.div whileHover={{ scale: 1.05 }} className="p-5 rounded-xl bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950 dark:to-cyan-950 border-2 border-teal-200 dark:border-teal-800">
@@ -1147,7 +1147,7 @@ function App() {
                     { activity: 'Emails', target: 30, actual: 28 },
                     { activity: 'LinkedIn', target: 10, actual: 10 },
                     { activity: 'Demos', target: 2, actual: 2 },
-                    { activity: 'Proposals', target: 3.5, actual: 4 },
+                    { activity: 'Upwork', target: 5, actual: 5 },
                     { activity: 'Meetings', target: 1.5, actual: 2 }
                   ]}>
                     <CartesianGrid strokeDasharray="3 3" />
